@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QA 部署練習</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #162a42; background: #eff4fa; }
+    body { margin: 0; padding: clamp(1rem, 6vw, 4rem) 1rem; }
+    main { box-sizing: border-box; max-width: 38rem; margin: auto; padding: clamp(1.25rem, 5vw, 2.5rem); background: #fff; border: 1px solid #cad7e6; border-radius: 1rem; }
+    h1 { margin: 0 0 .5rem; }
+    p { line-height: 1.6; }
+    button { padding: .7rem 1rem; border: 0; border-radius: .45rem; background: #184d94; color: white; font: inherit; cursor: pointer; }
+    a { color: #184d94; }
+    #result { min-height: 1.6em; color: #17653f; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>QA 測試站 v1</h1>
+    <p>確認版本後，按下按鈕做一次功能驗證。</p>
+    <button type="button" id="verify">點我驗證</button>
+    <p id="result" role="status"></p>
+    <a href="./qa-example-missing.html">開啟不存在的頁面，練習查看 404</a>
+  </main>
+  <script>
+    document.getElementById('verify').addEventListener('click', () => {
+      document.getElementById('result').textContent = '驗證成功';
+    });
+  </script>
+</body>
+</html>
